@@ -37,6 +37,7 @@ nav:
   - Home: index.md
   - About: about.md
   - Join the band: join.md
+  - Photos: photos.md
   - Past gigs: history.md
 
 plugins:

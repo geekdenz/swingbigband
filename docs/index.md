@@ -75,4 +75,4 @@ Join us for a toe-tapping evening full of holiday cheer, with music and songs fr
 
 </section>
 
-<p class="site-secondary-link"><a href="about/">About the band</a> · <a href="join/">Join the band</a> · <a href="history/">Past gigs</a></p>
+<p class="site-secondary-link"><a href="about/">About the band</a> · <a href="join/">Join the band</a> · <a href="photos/">Photos</a> · <a href="history/">Past gigs</a></p>
