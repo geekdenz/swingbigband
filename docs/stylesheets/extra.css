@@ -366,6 +366,18 @@
   box-shadow: 0 1rem 2.5rem rgb(0 0 0 / 24%);
 }
 
+.gig-video {
+  max-width: 480px;
+  margin: clamp(2rem, 5vw, 4rem) auto 0;
+}
+
+.gig-video video {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 1rem 2.5rem rgb(0 0 0 / 24%);
+}
+
 @media screen and (min-width: 76.25em) {
   .md-sidebar--primary {
     display: none;
