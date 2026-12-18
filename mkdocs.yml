@@ -1,5 +1,5 @@
 site_name: Manawatu Jazz Club Big Swing Band
-site_description: Christmas Party at the Willow Park Tavern on Sunday 13 December 2026 at 5 pm.
+site_description: A jazz big swing band in Palmerston North, New Zealand, playing under the Manawatu Jazz Club.
 site_url: !ENV [SITE_URL, "https://manawatujazzclubbigswing.band/"]
 
 exclude_docs: |
